@@ -1,8 +1,10 @@
 ## Tilak Sharma
 
-M.Sc. Botany (University of Kota) — plant biology background, applied to
-reproducible sequence analysis. I build small tools that produce a defensible
-answer, not a notebook that runs once.
+M.Sc. Botany (University of Kota) — plant biology background, applied to reproducible
+sequence analysis. I build small tools that produce a defensible answer, not a notebook
+that runs once. Upstream: measured defect reports against nf-core/tools (1,893 channel
+elements audited, 513 recoverable), Galaxy training-material, and EDAM — each with a
+patch and tests, not just a bug report.
 
 ### What I ship
 
