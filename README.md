@@ -42,9 +42,12 @@ rather than just that the pipeline runs.
 
 ### Working on
 
-RNA-seq and scRNA-seq analysis · Nextflow pipelines · plant and agri-genomics
-Member of the [nf-core](https://nf-co.re) community.
+RNA-seq and scRNA-seq analysis · Nextflow pipelines · computational drug discovery (QSAR, docking) · member of the [nf-core](https://nf-co.re) community.
 
 ### Available for freelance and contract bioinformatics work
 
 tilaksharma273@gmail.com
+
+---
+
+Full portfolio with methods and figures: https://TilakSharma07.github.io
