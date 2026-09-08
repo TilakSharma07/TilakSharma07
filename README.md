@@ -6,6 +6,15 @@ answer, not a notebook that runs once.
 
 ### What I ship
 
+**[inha-tb](https://github.com/TilakSharma07/inha-tb)** —
+QSAR and docking against *M. tuberculosis* InhA, built so the headline number is
+the honest one. 2,107 curated ChEMBL records, 1,417 unique molecules. A random
+train/test split overstates ROC-AUC by 0.069–0.119 because Bemis–Murcko
+scaffolds sit on both sides of it, so every number outside the full table is the
+scaffold-split one: 0.841, against 0.911 random. Docking is reported as the
+weaker method it turned out to be, after redocking the co-crystallised ligand
+into 4TZK reproduced its pose to 0.23 Å RMSD.
+
 **[16s-amplicon-report](https://github.com/TilakSharma07/16s-amplicon-report)** —
 16S amplicon analysis that refuses to write a report when its own checks fail.
 81 validation checks run before any output is produced: read counts must
