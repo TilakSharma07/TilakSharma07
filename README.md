@@ -84,6 +84,10 @@ corpus before a fix was proposed.
 | [galaxyproject/training-material](https://github.com/galaxyproject/training-material) | Citation linter `GTN:004` has a doubled slash in its regex and matches 0 links | Misses **47 legacy-host and 3 modern-host** PubMed links across **23 of 547 tutorials** |
 | [EDAM Ontology](https://github.com/edamontology/edamontology) | File extension recorded for only **61 of 612** live format concepts — root cause of the nf-core defect | 6 proposed extension values sourced |
 
+**Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004*
+
+**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`*
+
 ### Working on
 
 RNA-seq and scRNA-seq analysis · Nextflow pipelines · computational drug discovery (QSAR, docking) · member of the [nf-core](https://nf-co.re) community.
