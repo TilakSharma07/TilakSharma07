@@ -6,6 +6,35 @@ that runs once. Upstream: measured defect reports against nf-core/tools (1,893 c
 elements audited, 513 recoverable), Galaxy training-material, and EDAM — each with a
 patch and tests, not just a bug report.
 
+### Publications and tools
+
+**[The interpreter is part of the model](https://doi.org/10.20944/preprints202611.3128.v1)** —
+*Preprints* 2026, 202611.3128. One QSAR pipeline re-run across three software environments with the
+input data, feature matrix and train/test splits held bitwise identical. Random forest and logistic
+regression reproduce every metric exactly; gradient-boosted trees move Matthews correlation by 0.047.
+The drift is not monotonic in version distance, and perturbing 1,678 input cells by 4.6×10⁻¹³
+reproduces every metric to six decimals — so an environment file that pins libraries but not the
+interpreter does not pin the number.
+
+**[leakaudit](https://github.com/TilakSharma07/leakaudit)** — `pip install leakaudit` ·
+[doi:10.5281/zenodo.24609917](https://doi.org/10.5281/zenodo.24609917) —
+dependency-free static analyser for data leakage in Python source and Jupyter notebooks: a scaler
+fitted before the split, feature selection outside the fold, resampling over the whole table, a
+random split across rows sharing a patient or scaffold, held-out data passed as `eval_set`, cells
+executed out of order. Severity grades come from measurement rather than convention — fitting a
+scaler before the split is graded *medium* (+0.004 AUC, p = 0.35) while selecting features on all
+data is graded *high* (+0.093, p < 1e-6). Scans scikit-learn's 671 source files in 0.1 s with no
+code-level findings. 20 tests, CI on Python 3.9–3.13.
+
+Archived with citable DOIs on Zenodo: [inha-tb](https://doi.org/10.5281/zenodo.24561219) ·
+[protein-domain-burden](https://doi.org/10.5281/zenodo.24561221) ·
+[rnaseq-de-GSE60450](https://doi.org/10.5281/zenodo.24561223) ·
+[nf-fastq-qc](https://doi.org/10.5281/zenodo.24561225) ·
+[scRNAseq-PBMC-Analysis](https://doi.org/10.5281/zenodo.24561227) ·
+ORCID [0009-0002-8764-904X](https://orcid.org/0009-0002-8764-904X)
+
+**Available for freelance and contract bioinformatics work** — tilaksharma273@gmail.com
+
 ### What I ship
 
 **[inha-tb](/TilakSharma07/inha-tb)** —
@@ -84,9 +113,9 @@ corpus before a fix was proposed.
 | [galaxyproject/training-material](https://github.com/galaxyproject/training-material) | Citation linter `GTN:004` has a doubled slash in its regex and matches 0 links | Misses **47 legacy-host and 3 modern-host** PubMed links across **23 of 547 tutorials** |
 | [EDAM Ontology](https://github.com/edamontology/edamontology) | File extension recorded for only **61 of 612** live format concepts — root cause of the nf-core defect | 6 proposed extension values sourced |
 
-**Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004*
+**Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`*
 
-**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`*
+**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* (127/127 CI checks passing)
 
 ### Working on
 
