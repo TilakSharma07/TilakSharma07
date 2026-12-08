@@ -115,7 +115,7 @@ corpus before a fix was proposed.
 
 **Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`*
 
-**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* (127/127 CI checks passing)
+**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* (127/127 CI checks passing) · [nf-core/modules#14432](https://github.com/nf-core/modules/pull/14432) — *Make the mode-dependent RTGTOOLS_VCFEVAL outputs optional so all five output modes work* (11 tests covering every mode, lint clean)
 
 ### Working on
 
@@ -126,5 +126,7 @@ RNA-seq and scRNA-seq analysis · Nextflow pipelines · computational drug disco
 tilaksharma273@gmail.com
 
 ---
+
+[ORCID 0009-0002-8764-904X](https://orcid.org/0009-0002-8764-904X) · [Google Scholar](https://scholar.google.com/citations?user=ilEFEoAAAAAJ)
 
 Full portfolio with methods and figures: https://tilaksharma07.github.io
