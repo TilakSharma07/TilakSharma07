@@ -113,9 +113,9 @@ corpus before a fix was proposed.
 | [galaxyproject/training-material](https://github.com/galaxyproject/training-material) | Citation linter `GTN:004` has a doubled slash in its regex and matches 0 links | Misses **47 legacy-host and 3 modern-host** PubMed links across **23 of 547 tutorials** |
 | [EDAM Ontology](https://github.com/edamontology/edamontology) | File extension recorded for only **61 of 612** live format concepts — root cause of the nf-core defect | 6 proposed extension values sourced |
 
-**Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`*
+**Merged:** [galaxyproject/galaxy#23338](https://github.com/galaxyproject/galaxy/pull/23338) — *Remove the blinking ellipsis from LoadingSpan, keeping the spinner* · [galaxyproject/training-material#7093](https://github.com/galaxyproject/training-material/pull/7093) — *Fix the PMID regex in GTN:004* · [galaxyproject/training-material#7242](https://github.com/galaxyproject/training-material/pull/7242) — *Remove unused `Gtn::Linter.enumerate_all`* · [nf-core/modules#14432](https://github.com/nf-core/modules/pull/14432) — *Make the mode-dependent RTGTOOLS_VCFEVAL outputs optional so all five `--output-mode` values work* — bug found by measurement; 11 tests, one real and one stub run per mode
 
-**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* (127/127 CI checks passing) · [nf-core/modules#14432](https://github.com/nf-core/modules/pull/14432) — *Make the mode-dependent RTGTOOLS_VCFEVAL outputs optional so all five output modes work* (11 tests covering every mode, lint clean)
+**In review:** [nf-core/tools#4469](https://github.com/nf-core/tools/pull/4469) — *Signal EDAM load failure and widen the extension map* (127/127 CI checks passing)
 
 ### Working on
 
