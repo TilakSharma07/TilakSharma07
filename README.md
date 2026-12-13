@@ -6,6 +6,18 @@ that runs once. Upstream: measured defect reports against nf-core/tools (1,893 c
 elements audited, 513 recoverable), Galaxy training-material, and EDAM — each with a
 patch and tests, not just a bug report.
 
+### nf-core/modules — RTGTOOLS_VCFEVAL
+
+A test that passed on 8 December failed on 9 December with no change to the code,
+the container or the test data. `rtg vcfeval` stamps `##fileDate` into the VCF header
+in combine and ga4gh modes, so the md5 of the file — and of its `.tbi` index — moves
+at midnight UTC. Eight VCFs sat in the test work directories; exactly one carried a
+date line. The fix hashes the variant records through nft-vcf instead of the file.
+[#14432](https://github.com/nf-core/modules/pull/14432) and
+[#14467](https://github.com/nf-core/modules/pull/14467), both merged.
+
+https://raw.githubusercontent.com/TilakSharma07/TilakSharma07/main/assets/nfcore_vcfeval_story.mp4
+
 ### Publications and tools
 
 **[The interpreter is part of the model](https://doi.org/10.20944/preprints202611.3128.v1)** —
