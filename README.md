@@ -16,8 +16,6 @@ date line. The fix hashes the variant records through nft-vcf instead of the fil
 [#14432](https://github.com/nf-core/modules/pull/14432) and
 [#14467](https://github.com/nf-core/modules/pull/14467), both merged.
 
-https://raw.githubusercontent.com/TilakSharma07/TilakSharma07/main/assets/nfcore_vcfeval_story.mp4
-
 ### Publications and tools
 
 **[The interpreter is part of the model](https://doi.org/10.20944/preprints202611.3128.v1)** —
